@@ -4,7 +4,7 @@ This document will guide you through setting up your first Link using ESPLink. L
 
 ## Adding a Link
 
-- Add a new Link at https://vpn.esplink.vpn/dashboard/links by clicking the "Add Link" button.
+- Add a new Link at https://vpn.esplink.app/dashboard/links by clicking the "Add Link" button.
 - Choose a label. It can be anything. This is just for you to identify your Link later again. E.g. "My first Link".
 
 ## Configuring your Link

@@ -46,4 +46,6 @@ Use the Host and Port settings from your ESPLink dashboard.
 
 <img width="619" alt="link-host-port" src="https://github.com/esplink-app/esphome-config/assets/158797/462ae5e2-54f7-4a5b-ad45-935345959a18">
 
+You will get prompted to input the API encryption key. By default, the ESPLink configuration reuses your private key for the API. So simply copy and paste it here, too.
+
 Your Home Assistant will now connect to your ESPHome device via ESPLink and will continue to be able to do so for as long as both your Home Assistant and your ESPHome device have an internet connection. Even if they are not on the same network or even on opposite sides of the world.

@@ -37,6 +37,7 @@ packages:
 
 Replace `esplink_microvpn_privatekey` with the name you used when pasting your private key in the secrets.yaml and to replace `<allow-ip-address>` with the "Allowed Address" from your [ESPLink dashboard](https://vpn.esplink.app/dashboard/links). <br><br>
 <img width="608" alt="link-allowed-address" src="https://github.com/esplink-app/esphome-config/assets/158797/949c0079-ddb8-4105-9005-c85d297f862b" style="margin:5rem">
+
 Build and deploy your ESPHome configuration
 
 ## Connecting Home Assistant

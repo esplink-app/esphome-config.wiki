@@ -49,4 +49,4 @@ ESPLink is under heavy development and changing quickly. We are trying to keep t
 - You will get prompted to input the API encryption key. 
 - Paste your private key here again. You should be able to get it from your ESPHome secrets file, if you do not have it in your clipboard anymore.
 
-Your Home Assistant will now connect to your ESPHome node tunneled via ESPLink. This will allow your Home Assistant to connect to your ESPHome node even when it is no longer connected to your local network. All your ESPHome node needs is an internet connection. Your Home Assistant will then automatically re-connect to your node via ESPLink.
+Your Home Assistant will now connect to your ESPHome node tunneled via ESPLink. This will allow your Home Assistant to connect to your ESPHome node even when it is no longer connected to your local network. All your ESPHome node needs is an internet connection. Your Home Assistant will automatically re-connect via ESPLink.

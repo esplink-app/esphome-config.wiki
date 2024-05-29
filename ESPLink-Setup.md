@@ -1,6 +1,7 @@
 # Setting up your first Link
 
-This document will guide you through setting up your first Link using ESPLink. Let me know if you run into any problems or need any help in getting this working. The experience is still very rough around the edges and you shouldn't feel bad if you can't figure it out by yourself immediately.
+This document will guide you through setting up your first Link using ESPLink. Don't hesitate to reach out should you run into any problems. You can find contact information on your dashboard homepage. If you do not yet have an ESPLink account, feel free to sign up for one at https://vpn.esplink.app
+We are currently in closed alpha and will grant access to the service on an incremental basis. Your best chance to get an account is to sign up for the waitlist or get an invite link from an existing user.
 
 ## Adding a Link
 

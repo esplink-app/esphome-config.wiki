@@ -22,7 +22,8 @@ ESPLink is under heavy development and changing quickly. We are trying to keep t
   <img width="390" alt="link-generate-keypair" src="https://github.com/esplink-app/esphome-config/assets/158797/d36959f4-19ed-4f88-b228-bf4a2b6924ac">
 - The "Generate Keypair" dialog will open with a newly generated private and public keypair. 
 - Copy the private key YAML for later use.
-  *NOTE: The private key is generated in your browser and are never transmitted, shared or stored. If you close this dialog without copying it, it will be lost forever and you will have to generate a new keypair.
+
+  *NOTE: The private key is generated in your browser and are never transmitted, shared or stored. If you close this dialog without copying it, it will be lost forever and you will have to generate a new keypair.*
 - Now click "Adopt Public Key". <br><br>
   <img width="550" alt="generate-keypair-dialog" src="https://github.com/esplink-app/esphome-config/assets/158797/cf2c5a12-19ad-4b3f-86cf-9d209b1361e4">
 - Save your Link with the new public key.
@@ -32,11 +33,9 @@ ESPLink is under heavy development and changing quickly. We are trying to keep t
 - Paste the private key YAML into your ESPHome secrets file. You can find it in the top right corner of you ESPHome dashboard.<br><br>
 <img width="567" alt="esphome-secrets" src="https://github.com/esplink-app/esphome-config/assets/158797/caf8ee7d-d0c6-4b2a-95be-f372795f8082"><br><br>
 
-- Go back to the ESPLink [Links overview](https:///vpn.esplink.app/dashboard/links/)
-- Find the Link you just created
+- Go back to the ESPLink [Links overview](https:///vpn.esplink.app/dashboard/links/) and find the Link you just created
 - Click the little "ESPHome Config" button in the top right corner, next to the Edit button.
-- The ESPHome configuration dialog opens.
-- Copy the YAML and paste it into the config file of your ESPHome node.
+- From the ESPHome Configuration dialog copy the YAML and paste it into the config file of your ESPHome node on the ESPHome dashboard.
 - Build and deploy your ESPHome node configuration
 
 ## Connecting Home Assistant

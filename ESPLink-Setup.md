@@ -50,3 +50,5 @@ ESPLink is under heavy development and changing quickly. We are trying to keep t
 - Paste your private key here again. You should be able to get it from your ESPHome secrets file, if you do not have it in your clipboard anymore.
 
 Your Home Assistant will now connect to your ESPHome node tunneled via ESPLink. This will allow your Home Assistant to connect to your ESPHome node even when it is no longer connected to your local network. All your ESPHome node needs is an internet connection. Your Home Assistant will automatically re-connect via ESPLink.
+
+*NOTE: It is important that you **do not reboot** your ESPHome node after you have added it to Home Assistant. Whenever your ESPHome node reconnects to your local network, Home Assistant will override your nodes network address, making it connect to it locally instead of via ESPLink. If you do run into problems connecting to your ESPHome node once you have deployed it remotely, first try to deleting and re-adding the node in Home Assistant, using the ESPLink host and port.*

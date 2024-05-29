@@ -25,7 +25,8 @@ ESPLink is under heavy development and changing quickly. We are trying to keep t
 
   *NOTE: The private key is generated in your browser and are never transmitted, shared or stored. If you close this dialog without copying it, it will be lost forever and you will have to generate a new keypair.*
 - Now click "Adopt Public Key". <br><br>
-  <img width="550" alt="generate-keypair-dialog" src="https://github.com/esplink-app/esphome-config/assets/158797/cf2c5a12-19ad-4b3f-86cf-9d209b1361e4">
+![Screenshot 2024-05-29 144233](https://github.com/esplink-app/esphome-config/assets/158797/7c8f033a-7a14-4fa7-92f5-edaf6c15f515)
+
 - Save your Link with the new public key.
 
 ## ESPHome Configuration
@@ -34,7 +35,8 @@ ESPLink is under heavy development and changing quickly. We are trying to keep t
 <img width="567" alt="esphome-secrets" src="https://github.com/esplink-app/esphome-config/assets/158797/caf8ee7d-d0c6-4b2a-95be-f372795f8082"><br><br>
 
 - Go back to the ESPLink [Links overview](https:///vpn.esplink.app/dashboard/links/) and find the Link you just created
-- Click the little "ESPHome Config" button in the top right corner, next to the Edit button.
+- Click the little "ESPHome Config" button in the top right corner, next to the Edit button
+![Screenshot 2024-05-29 143954](https://github.com/esplink-app/esphome-config/assets/158797/341de4e7-86e0-4e51-99b7-0defbafcddbe)
 - From the ESPHome Configuration dialog copy the YAML and paste it into the config file of your ESPHome node on the ESPHome dashboard.
 - Build and deploy your ESPHome node configuration
 
@@ -43,7 +45,6 @@ ESPLink is under heavy development and changing quickly. We are trying to keep t
 - Remove your ESPHome node if you had added it to your Home Assistant before
 - Re-add the ESPHome node [via this link](https://my.home-assistant.io/redirect/config_flow_start/?domain=esphome). **__Do not__ use the automatic device discovery**.
 - Enter your Link's Host and Port values. You can find those on the [Link overview](https://vpn.esplink.app/dashboard/links/).
-
 <img width="619" alt="link-host-port" src="https://github.com/esplink-app/esphome-config/assets/158797/462ae5e2-54f7-4a5b-ad45-935345959a18">
 
 - You will get prompted to input the API encryption key. 

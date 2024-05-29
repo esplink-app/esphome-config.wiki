@@ -40,7 +40,7 @@ ESPLink is under heavy development and changing quickly. We are trying to keep t
 
 ## Connecting Home Assistant
 
-- Remove your ESPHome node if you had added your ESPHome node to Home Assistant before
+- Remove your ESPHome node if you had added it to your Home Assistant before
 - Re-add the ESPHome node [via this link](https://my.home-assistant.io/redirect/config_flow_start/?domain=esphome). **Do not use the automatic device discovery**.
 - Enter your Link's Host and Port values. You can find those on the [Link overview](https://vpn.esplink.app/dashboard/links/).
 

@@ -12,6 +12,8 @@ Setting up your first Link is a three step process:
 
 ESPLink is under heavy development and changing quickly. We are trying to keep this guide up to date, but minor details might be slightly different.
 
+You can also find this guide [as a video on YouTube](https://youtu.be/WrCF9Gdstuc).
+
 ## Adding a Link
 
 - Add a new Link at https://vpn.esplink.app/dashboard/links by clicking the "Add Link" button.

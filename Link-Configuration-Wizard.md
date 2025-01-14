@@ -1,4 +1,4 @@
-This document will guide you through how to setup and configure a Link using the new configuration wizard. Don't hesitate to reach out if you run into any problems or need additional help getting setup. We are trying to make the process as easy and seamless as possible, but it can still be technically quite demanding at time to get setup correctly.
+This document will guide you through how to setup and configure a Link using the new configuration wizard. Don't hesitate to [reach out](#need-more-help) if you run into any problems or need additional help getting setup. We are trying to make the process as easy and seamless as possible, but it can still be technically quite demanding at time to get setup correctly.
 
 # Setting up a new Link using the Wizard
 
@@ -135,3 +135,9 @@ There are other ways for Home Assistant to auto-discover your ESPHome device, in
 
 #### My ESPHome device is deployed remotely and shows connected to the ESPLink backend, but the Home Assistant connection fails. What should I do?
 You may have not correctly configured your ESPHome device in Home Assistant or Home Assistant has auto-discovered your device and reconfigured it using a local address before you have deployed it remotely (also see [The ESPHome device appears to be connected in Home Assistant, but the Home Assistant connection verification in ESPLink fails. What should I do?](#the-esphome-device-appears-to-be-connected-in-home-assistant-but-the-home-assistant-connection-verification-in-esplink-fails-what-should-i-do)).
+
+To resolve this issue remove the ESPHome device from your Home Assistant and follow the wizard steps from [Configure Home Assistant](#configure-home-assistant) again.
+
+# Need more help?
+
+Please feel free to reach out to us for additional help at any time. You can find our contact information on your [ESPLink dashboard homepage](https://vpn.esplink.app/dashboard/).

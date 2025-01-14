@@ -25,9 +25,6 @@ ESPLink uses the browsers crypto primitives and the Wireguard JavaScript referen
 #### Can I use my own public private keypair?
 Yes, you can generate your own public and private keypair and use those instead. Configure your ESPHome node to use your own private key and provide the public key to ESPLink through the web interface. To do that, find the Link on you [Link dashboard](https://vpn.esplink.app) and click the little pencil icon to edit the Link. Copy your public key into the "Public Key" field and hit save.
 
-#### I am getting an error that no private key was found. What should I do?
-ESPLink never stores your private key. If you close the wizard after generating a keypair, the private key will not be retained by ESPLink. If you haven't previously completed the "Copy Private Key" step yet, you will have to generate a new keypair. Click the "Regenerate Keypair" button on the "Generate Keypair" step to do so.
-
 If you have previously completed the "Copy Private Key" step and copied your private key to your ESPHome dashboard, then you can simply skip ahead to the "Configure ESPHome" step by clicking on that step. The "Copy Private Key" step will remain incomplete, but that is ok.
 
 #### My private key was compromised! Can I replace my keypair?
@@ -41,6 +38,9 @@ The wizard will guide you through and provide to you the public and private keys
 Copy the private key secret YAML into your ESPHome dashboards secrets file. You can easily copy the secret YAML by hovering over the text box and clicking the little copy icon that shows in the top right corner. The wizard provides a little visual video aid to help you find your secrets file on your ESPHome dashboard.
 
 ### Common Questions
+
+#### I am getting an error that no private key was found. What should I do?
+ESPLink never stores your private key. If you close the wizard after generating a keypair, the private key will not be retained by ESPLink. If you haven't previously completed the "Copy Private Key" step yet, you will have to generate a new keypair. Click the "Regenerate Keypair" button on the "Generate Keypair" step to do so.
 
 #### Where can I find my ESPHome dashboard?
 You can learn more about how to install ESPHome and how to open your ESPHome dashboard on the [ESPHome website](https://esphome.io/guides/getting_started_hassio).

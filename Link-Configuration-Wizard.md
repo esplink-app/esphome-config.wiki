@@ -17,28 +17,7 @@ Once you click "Continue" ESPLink will automatically configure your Link to use 
 
 You will need the private key to correctly configure your ESPHome node. The wizard will guide you through this process in the next step.
 
-## Copy private key
-
-Copy the private key secret into your ESPHome dashboards secrets file. The wizard provides you with a little visual video aid to help you find your secrets.yaml
-
-You can easily copy the secret YAML by hovering over the text box and clicking the little copy icon that shows in the top right corner.
-
-#### How do can I add multiple private key secrets to my secrets YAML without collisions?
-The private key secret uses a stable human readable identifier based on ESPLink's internal link ID. Each of your Links will have it's own unique private key identifier that will remain stable for that Link even when it's label, configuration or keypair changes.
-
-## Update ESPHome configuration
-
-## Install ESPHome firmware
-
-## Verify ESPHome connection
-
-## Configure Home Assistant
-
-## Copy encryption key
-
-## Verify Home Assistant connection
-
-# Frequently Asked Questions
+### Common Questions
 
 #### How does ESPLink ensure the key generation process is secure?
 ESPLink uses the browsers crypto primitives and the Wireguard JavaScript reference implementation to generate the public private keypair in your browser. From there the private key never gets transmitted or stored in non-ephemeral memory.
@@ -56,3 +35,53 @@ Yes, simply go to the "Generate Keypair" step and click the "Regenerate Keypair"
 
 #### Where can I inspect the generated keypair?
 The wizard will guide you through and provide to you the public and private keys in the steps you will need them. You can however reveal both the public and private keys by clicking on "Show keys" on the "Generate Keypair" step.
+
+## Copy private key
+
+Copy the private key secret YAML into your ESPHome dashboards secrets file. You can easily copy the secret YAML by hovering over the text box and clicking the little copy icon that shows in the top right corner. The wizard provides a little visual video aid to help you find your secrets file on your ESPHome dashboard.
+
+
+### Common Questions
+
+#### Where can I find my ESPHome dashboard?
+You can learn more about how to install ESPHome and how to open your ESPHome dashboard on the [ESPHome website](https://esphome.io/guides/getting_started_hassio).
+
+#### How can I add multiple private key secrets to my secrets YAML without collisions?
+The private key secret uses a stable human readable identifier based on ESPLink's internal link ID. Each of your Links will have it's own unique private key identifier that will remain stable for that Link even when it's label, configuration or keypair changes.
+
+## Update ESPHome configuration
+In this step you will update your ESPHome node's configuration to connect to the ESPLink backend. Simply copy the configuration snippet from the text box into your node's configuration. You can easily copy the configuration by hovering over the text box and clicking the little copy icon in the top right corner. It is best to copy it to the very top of the configuration. 
+
+If you do not yet have an ESPHome device setup, you will need to do this first. You can learn how to configure your first ESPHome device on the [ESPHome website](https://esphome.io/guides/getting_started_hassio).
+
+### Common Questions
+
+#### Where can I learn more about these configuration changes?
+The provided configuration does primarily two things:
+
+1. Set the device specific Wireguard parameters (i.e. the device address and private key)
+2. Pull in the ESPLink namespace specific configuration package
+
+You can inspect the code of the package on [Github](https://github.com/esplink-app/esphome-config/). The specific configuration used depends on your ESPLink namespace. During the prerelease alpha, this is the 'test' namespace and the test.yaml configuration file. In essence it configures the ESPHome Wireguard client to connect to the ESPLink Wireguard backend.
+
+#### What is Wireguard? How does it relate to ESPLink?
+Wireguard is a state of the art and fully encrypted VPN technology. It forms the backbone of the service ESPLink provides and enables ESPHome devices to securely and safely connect to the ESPLink backend.
+
+## Install ESPHome firmware
+In this step we will build and install the updated firmware configuration to the ESPHome device. ESPHome will do most of the heavy lifting here for us. Simply select "Install" from your devices three-dot menu and choose to install the firmware wirelessly.
+
+### Common Questions
+#### The install console dialog opens, but nothing happens. What should I do?
+Be patient. The wizard shows a video of the process but significantly speeds up some of steps. If your ESPHome dashboard runs on a single board computer, like a Raspberry Pi it may take several minutes to build and upload the new firmware image.
+
+#### How can I update my configuration after I remotely deployed my linked ESPHome device?
+Currently ESPLink does not officially support remotely updating your ESPHome device. You will need to connect your ESPHome device locally to your ESPHome dashboard again to make any changes to the configuration. If this is something you are interested in for the future, please let us know.
+
+## Verify ESPHome connection
+
+## Configure Home Assistant
+
+## Copy encryption key
+
+## Verify Home Assistant connection
+

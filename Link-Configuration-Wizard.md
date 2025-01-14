@@ -104,6 +104,8 @@ Do *NOT* use the auto-discovery flow to add your device to Home Assistant. The a
 
 If you have My Home Assistant setup, you can also click the "Add Integration to My Home Assistant" button on the setup wizard instead of manually opening the Add Integration flow on your Home Assistant dashboard.
 
+### Common Questions
+
 #### My device is already added to Home Assistant. Can I just update the configuration?
 Sadly this is currently not supported by the ESPHome integration. You will need to delete and readd the ESPHome device for it to connect via ESPLink.
 
@@ -112,6 +114,8 @@ If Home Assistant was able to establish a connection to your ESPHome device it w
 
 ## Verify Home Assistant connection
 During this step ESPLink will verify your Home Assistant connection. This should not take very long. Once your connection was verified your Link is fully setup and operational. Time to deploy your ESPHome device remotely!
+
+### Common Questions
 
 #### The ESPHome device appears to be connected in Home Assistant, but the Home Assistant connection verification in ESPLink fails. What should I do?
 This can happen if you add the ESPHome device via the auto-discovery flow or if Home Assistant auto-discovers and reconfigures your ESPHome device later. Home Assistant will automatically reconfigure devices it "sees" on the local network with the local connectivity information. There is currently no way to disable this behavior selectively from within Home Assistant.

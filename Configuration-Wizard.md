@@ -137,7 +137,7 @@ mdns:
 
 Don't forget to rebuild and flash your ESPHome device after making this change.
 
-Disabling MDNS will prevent Home Assistant from auto-discovering and reconfiguring your device in most circumstances. It will however also prevent the ESPHome dashboard from discovering your device. As a result your ESPHome device will always show as "Offline" on your ESPHome dashboard. This will not prevent you from configuring and flashing your ESPHome device as long as it is connected to the same network as your ESPHome dashboard.
+Disabling MDNS will prevent Home Assistant from auto-discovering and reconfiguring your device in most circumstances. It will however also prevent the ESPHome dashboard from discovering your device. As a result your ESPHome device will always show as "Offline" on your ESPHome dashboard. To continue to be able to configure and flash your ESPHome device using the ESPHome dashboard, you will need to set use_address to the devices local IP address. See the [official ESPHome documentation for details](https://esphome.io/components/esphome.html#changing-esphome-node-name).
 
 There are other ways for Home Assistant to auto-discover your ESPHome device, in particular if you have your network router integrated into Home Assistant, but this will take care of the most common way for Home Assistant to auto-discover your device.
 

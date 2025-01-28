@@ -1,13 +1,17 @@
 This document will guide you through how to setup and configure a Link using the new configuration wizard. Don't hesitate to [reach out](#need-more-help) if you run into any problems or need additional help getting setup. We are trying to make the process as easy and seamless as possible, but it can still be technically quite demanding at time to get setup correctly.
 
-# Setting up a new Link using the Wizard
+# Configuring a Link using the Wizard
 
-The new link configuration wizard will guide you through all of these steps. This documentation will provide some additional details and tips should you get stuck anywhere.
+The configuration wizard will guide you through all required configuration steps. This documentation will provide some additional details and tips should you get stuck anywhere.
 
 ## Create Link
 To create a new Link using the wizard, go to your [link dashboard](https://vpn.esplink.app/dashboard/links) and click "Add Link". You will get prompted to enter a label for you Link. This label is for you to be able to identify your Link later. 
 
 The wizard will open and guide you through the next steps.
+
+## Configure existing Link
+
+You can a start the wizard to configure or reconfigure an existing Link. Find the Link you would like to configure on your [link dashboard](https://vpn.esplink.app/dashboard/links) and click the little wand icon to start the wizard.
 
 ## Generate keypair
 

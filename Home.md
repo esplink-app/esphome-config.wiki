@@ -1,1 +1,3 @@
-Welcome to the esphome-config wiki!
+In this wiki you can find additional documentation to help you get your Link setup. We recommend using the [[Configuration Wizard]] to setup your link for the first time. It guides you through the process step by step and validates your setup before completing. 
+
+If you prefer to manually go through the setup process without additional guidance or just want to make a quick change to your existing configuration, knowing what you are doing, you can also use the [[Manual Setup]] steps.
